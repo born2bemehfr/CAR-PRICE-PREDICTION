@@ -10,6 +10,7 @@ In this repository you will find a project combining many skills like : Data war
 - Transform : the transformation on the dataset for the datawarehouse (dim_date, dim_vehicule,.... fact_cars_sales)
 - car_dwh.sql : sql queriees to build the datawarehouse
 - uploead.py : python code to upload tables one by one
+- Data warehouse side.rar : unzip the file the have access to the differents dimensions anf fact tables
 
 ## Details about the work.
 
